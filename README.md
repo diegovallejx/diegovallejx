@@ -1,5 +1,7 @@
-## Hi there 👋
-
+## About me
+Soy Diego, de profesión Enfermero, trabajo actualmente en UTI Neuroquirúrgica en 4to turno  
+Aprendiendo habilidades de informática clínica  
+Comenzando en gitHub  
 <!--
 **diegovallejx/diegovallejx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
